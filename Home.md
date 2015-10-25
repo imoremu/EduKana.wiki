@@ -9,5 +9,5 @@ EduKana is a free source project developed to provide an LMS (Learning Managemen
 
 - **Simple**: EduKana looks for simplicity in its use, allowing teachers and students to use it with no advanced knowledges of SW system configuration.
 
-- **Constructive / collaborative / game oriented**: The best way to learn is to create, investigate and discuss, with the help of a teacher to allow removing obstacles or wrong / no exit paths. EduKana search to make this possible by a GymKana approach.
+- **Constructive / collaborative / game oriented**: The best way to learn is to create, investigate and discuss with the help of a teacher to allow removing obstacles or wrong / no exit paths. EduKana search to make this possible by a GymKana approach.
   
